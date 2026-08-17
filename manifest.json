@@ -1,0 +1,17 @@
+{
+  "name": "Manishilaina Producciones",
+  "short_name": "Manishilaina",
+  "description": "Plataforma de Producción Audiovisual, Cine y Publicidad",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0d0e11",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

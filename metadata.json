@@ -1,0 +1,6 @@
+{
+  "name": "Manishilaina Producciones",
+  "description": "Plataforma web corporativa y panel de administración CMS para productora audiovisual de cine, comerciales, cortometrajes y fotografía.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
